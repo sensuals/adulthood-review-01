@@ -22,10 +22,14 @@ def check_gate(text):
     # only white space. The brief also caps the review at 25
     # words in one sentence on one line, so fail loudly here
     # rather than write an entry the judge would never see.
+    # One sentence means one full stop, at the very end.
     assert 1 <= len(text) <= MAX_CHARS, "entry outside 1-160 gate"
     assert text.strip(), "entry is only white space"
     assert len(text.split()) <= MAX_WORDS, "entry over 25 words"
     assert "\n" not in text, "entry must stay on one line"
+    assert text.count(".") == 1 and text.endswith("."), (
+        "entry must be one sentence ending in a full stop"
+    )
     text.encode("utf-8")
 
 
