@@ -5,10 +5,9 @@
 [![reward](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/sensuals/adulthood-review-01/reward.svg)](https://make.fun/bounty/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
 
 A one-sentence store review of being an adult, written to
-`/output/entry.txt` by `main.py`. The listing left out the
-adult supervision, so dinner happens at the open fridge:
-ingredients eaten standing up while dinner is still deciding
-what it is.
+`/output/entry.txt` by `main.py`. The verdict is one star:
+when the plumbing emergency came, the grown-up who showed
+up was the buyer, holding the plunger.
 
 ## Run it
 

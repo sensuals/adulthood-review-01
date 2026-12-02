@@ -1,16 +1,16 @@
 """Write the adulthood review to entry.txt.
 
-The review is one sentence in a store voice. It opens with a
-listing complaint, the part that was not included, then proves
-it with one nightly scene: eating the dinner ingredients at
-the open fridge while dinner itself is still being decided.
+The review is one sentence in a store voice. It opens with
+a one-star verdict, then proves it with a household
+emergency: the grown-up who was supposed to handle it
+turns out to be the buyer, plunger in hand.
 """
 
 import os
 
 ENTRY = (
-    "Adult supervision not included: I eat ingredients at "
-    "the open fridge while deciding what dinner is."
+    "One star: I looked for a grown-up and found me, "
+    "already holding the plunger."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_WORDS = 25
