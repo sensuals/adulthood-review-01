@@ -1,16 +1,16 @@
 """Write the adulthood review to entry.txt.
 
 The review is one sentence in a store voice. It opens with
-a one-star verdict, then proves it with a household
-emergency: the grown-up who was supposed to handle it
-turns out to be the buyer, plunger in hand.
+a one-star verdict, then proves it at the self-checkout:
+the machine flags the buyer as the unexpected item, and
+the buyer apologizes to the machine every day.
 """
 
 import os
 
 ENTRY = (
-    "One star: I looked for a grown-up and found me, "
-    "already holding the plunger."
+    "One star: I am the unexpected item in the bagging area, "
+    "apologizing to a machine daily."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_WORDS = 25
@@ -22,13 +22,18 @@ def check_gate(text):
     # only white space. The brief also caps the review at 25
     # words in one sentence on one line, so fail loudly here
     # rather than write an entry the judge would never see.
-    # One sentence means one full stop, at the very end.
+    # One sentence means one full stop, at the very end. The
+    # quoted machine phrase is the punch, so guard it verbatim:
+    # a reworded bagging-area line would lose the store voice.
     assert 1 <= len(text) <= MAX_CHARS, "entry outside 1-160 gate"
     assert text.strip(), "entry is only white space"
     assert len(text.split()) <= MAX_WORDS, "entry over 25 words"
     assert "\n" not in text, "entry must stay on one line"
     assert text.count(".") == 1 and text.endswith("."), (
         "entry must be one sentence ending in a full stop"
+    )
+    assert "unexpected item in the bagging area" in text, (
+        "quoted checkout phrase must stay verbatim"
     )
     text.encode("utf-8")
 
