@@ -6,8 +6,8 @@
 
 A one-sentence store review of being an adult, written to
 `/output/entry.txt` by `main.py`. The verdict is one star:
-when the plumbing emergency came, the grown-up who showed
-up was the buyer, holding the plunger.
+at the self-checkout the buyer is the unexpected item in
+the bagging area, apologizing to a machine daily.
 
 ## Run it
 
